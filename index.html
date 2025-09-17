@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Explorer</title>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Explorer</div>
+            <ul class="nav-links" id="navlinks">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="favourite.html">Favourite</a></li>
+            </ul>
+            <div class="s-menu" id="smenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+    </nav>
+
+    <section class="hero" id="hero">
+        <div class="herotext">
+            <h1>Explore the World with Us</h1>
+            <p>Your Journey begins here - find your perfect trip today</p>
+            <a href="#packages" class="btn">Discover Packages</a>
+        </div>
+    </section>
+
+    <section id="destinations" class="section">
+        <h2>Top Destinations</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="./images/paris.jpg" alt="paris">
+                <h3>Paris</h3>
+                <p>The city of lights awaits you</p>
+            </div>
+            <div class="card">
+                <img src="./images/maldives.jpg" alt="maldives">
+                <h3>Maldives</h3>
+                <p>Relax in paradise island</p>
+            </div>
+            <div class="card">
+                <img src="./images/japan.jpg" alt="japan">
+                <h3>Japan</h3>
+                <p>Dicover culture and tradition</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="packages" class="packages section">
+        <h2>Travel Packages</h2>
+        <div class="packages-grid">
+            <div class="package-card">
+                <h3>Basic</h3>
+                <p class="price">$499</p>
+                <ul>
+                    <li>3 Days / 2 Nights</li>
+                    <li>Standard Hotel</li>
+                    <li>Free Breakfast</li>
+                    <li>City Tours</li>
+                </ul>
+                <a href="#" class="btn">Choose Plan</a>
+            </div>
+            <div class="package-card popular">
+                    <h3>Standard</h3>
+                    <p class="price">$899</p>
+                    <ul>
+                        <li>5 Days / 4 Nights</li>
+                        <li>3-Star Hotel</li>
+                        <li>Free Meals</li>
+                        <li>Guided Tours</li>
+                    </ul>
+                    <a href="#" class="btn">Choose Plan</a>
+                </div>
+
+            <div class="package-card">
+                <h3>Premium</h3>
+                <p class="price">$1500</p>
+                <ul>
+                    <li>7 Days / 6 Nights</li>
+                    <li>Luxury Hotel</li>
+                    <li>All Meals Included</li>
+                    <li>Private Guide</li>
+                </ul>
+                <a href="#" class="btn">Choose Plan</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials section">
+        <h2>What Our Customers Say</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <img src="./images/micheal lee.jpg" alt="Micheal Lee">
+                <p>"Explorer made my dream trip to paris unforggetable! The service was 
+                    outstanding."</p>
+                    <h4>Micheal Lee</h4>
+                    <span>Singapore</span>
+            </div>
+            <div class="testimonial-card">
+                <img src="./images/Sarah Johnson.jpg" alt="Sarah Johnson">
+                <p>"I booked the Maldives package and it was worth every penny. Best vacation ever!"</p>
+                <h4>Sarah Johnson</h4>
+                <span>USA</span>
+            </div>
+            <div class="testimonial-card">
+                <img src="./images/Aisha Bello (2).jpg" alt="Aisha Bello">
+                <p>"Japan tour was well organied and so much fun. Highly recommend Explorer."</p>
+                <h4>Aisha Bello</h4>
+                <span>Nigeria</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact section" id="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-grid">
+            <div class="contact-form">
+                <form action="#" method="post">
+                    <label for="name">Full Name</label>
+                    <input id="name" type="text" name="name" placeholder="Your Name...." required>
+
+                    <label for="email">Email:</label>
+                    <input id="email" type="email" name="email" placeholder="Email" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" cols="10" rows="15" placeholder="Write your message...." required></textarea>
+
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+
+            <div class="contact-map">
+                <iframe src="https://www.google.com/maps/embed/v1/place?key=API_KEY
+                &q=Space+Needle,Seattle+WA" allowfullscreen ="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+    <script src="./index.js"></script>
+</body>
+</html>
